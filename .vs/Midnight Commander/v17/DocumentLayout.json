@@ -1,0 +1,570 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\texteditor\\texteditorcomponents\\selection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\texteditor\\texteditorcomponents\\selection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\texteditor\\texteditorcomponents\\itexteditorcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\texteditor\\texteditorcomponents\\itexteditorcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\texteditor\\texteditorcomponents\\cursor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\texteditor\\texteditorcomponents\\cursor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\texteditor\\texteditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\texteditor\\texteditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\fsitem\\fsiteminfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:fsitem\\fsiteminfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\services\\texteditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:services\\texteditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\dirwindowfuncs\\fsitemrenamewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\dirwindowfuncs\\fsitemrenamewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\textbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\textbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\dirwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\dirwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\dirwindowfuncs\\fsitemmovewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\dirwindowfuncs\\fsitemmovewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\dirwindowfuncs\\fsitemcopywindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\dirwindowfuncs\\fsitemcopywindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\services\\directoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:services\\directoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\texteditorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\texteditorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\confirmationpopupwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\confirmationpopupwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\popupwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\popupwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\dirwindowfuncs\\fsitemcreatewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\dirwindowfuncs\\fsitemcreatewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\dirwindowfuncs\\fsitemdeletewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\dirwindowfuncs\\fsitemdeletewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\messagewindowtypeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:messagewindowtypeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\messagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\messagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\labelbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\labelbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\fsitem\\fsobjecttypeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:fsitem\\fsobjecttypeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\services\\dirserviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:services\\dirserviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\icomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\icomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\choicebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\choicebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\texteditorfuncs\\texteditorsearchwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\texteditorfuncs\\texteditorsearchwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\windows\\popupwindows\\texteditorfuncs\\texteditorreplacewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:windows\\popupwindows\\texteditorfuncs\\texteditorreplacewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\components\\row.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:components\\row.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|c:\\users\\sasas\\onedrive\\plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\midnight commander_v11_3\\midnight commander.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0FA1E1FA-0F9B-439D-ADE4-B73204968B6D}|Midnight Commander.csproj|solutionrelative:midnight commander.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cursor.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\Cursor.cs",
+              "RelativeDocumentMoniker": "Components\\TextEditor\\TextEditorComponents\\Cursor.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\Cursor.cs",
+              "RelativeToolTip": "Components\\TextEditor\\TextEditorComponents\\Cursor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T17:31:16.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITextEditorComponent.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\ITextEditorComponent.cs",
+              "RelativeDocumentMoniker": "Components\\TextEditor\\TextEditorComponents\\ITextEditorComponent.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\ITextEditorComponent.cs",
+              "RelativeToolTip": "Components\\TextEditor\\TextEditorComponents\\ITextEditorComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T15:55:13.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Selection.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\Selection.cs",
+              "RelativeDocumentMoniker": "Components\\TextEditor\\TextEditorComponents\\Selection.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditorComponents\\Selection.cs",
+              "RelativeToolTip": "Components\\TextEditor\\TextEditorComponents\\Selection.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAACwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:52:58.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextEditorService.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\TextEditorService.cs",
+              "RelativeDocumentMoniker": "Services\\TextEditorService.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\TextEditorService.cs",
+              "RelativeToolTip": "Services\\TextEditorService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T11:57:20.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FSItemInfo.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\FsItem\\FSItemInfo.cs",
+              "RelativeDocumentMoniker": "FsItem\\FSItemInfo.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\FsItem\\FSItemInfo.cs",
+              "RelativeToolTip": "FsItem\\FSItemInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:50:37.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextEditor.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditor.cs",
+              "RelativeDocumentMoniker": "Components\\TextEditor\\TextEditor.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextEditor\\TextEditor.cs",
+              "RelativeToolTip": "Components\\TextEditor\\TextEditor.cs",
+              "ViewState": "AgIAABkBAAAAAAAAAAAhwCQBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T12:19:05.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FSItemRenameWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemRenameWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemRenameWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemRenameWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemRenameWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:25:59.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FSItemDeleteWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemDeleteWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemDeleteWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemDeleteWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemDeleteWindow.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAgwD8AAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T18:50:47.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TextEditorWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\TextEditorWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\TextEditorWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T12:17:23.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DirectoryService.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\DirectoryService.cs",
+              "RelativeDocumentMoniker": "Services\\DirectoryService.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\DirectoryService.cs",
+              "RelativeToolTip": "Services\\DirectoryService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwEkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:50:02.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FSItemCreateWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemCreateWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemCreateWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemCreateWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemCreateWindow.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAIwG4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T18:00:07.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConfirmationPopupWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\ConfirmationPopupWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\ConfirmationPopupWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\ConfirmationPopupWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\ConfirmationPopupWindow.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEIAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T12:55:47.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConsoleHelper.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\ConsoleHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleHelper.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\ConsoleHelper.cs",
+              "RelativeToolTip": "ConsoleHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T16:34:13.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FSItemMoveWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemMoveWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemMoveWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemMoveWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemMoveWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T22:02:32.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Button.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Button.cs",
+              "RelativeDocumentMoniker": "Components\\Button.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Button.cs",
+              "RelativeToolTip": "Components\\Button.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACIAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T09:09:58.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PopupWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\PopupWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\PopupWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\PopupWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\PopupWindow.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T14:40:16.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FSItemCopyWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemCopyWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemCopyWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\DirWindowFuncs\\FSItemCopyWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\DirWindowFuncs\\FSItemCopyWindow.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAGgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T11:02:35.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DirWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\DirWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\DirWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\DirWindow.cs",
+              "RelativeToolTip": "Windows\\DirWindow.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAkwIQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:54:46.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Table.cs",
+              "RelativeDocumentMoniker": "Components\\Table.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Table.cs",
+              "RelativeToolTip": "Components\\Table.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAABQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:48:34.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Midnight Commander.csproj",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Midnight Commander.csproj",
+              "RelativeDocumentMoniker": "Midnight Commander.csproj",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Midnight Commander.csproj",
+              "RelativeToolTip": "Midnight Commander.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-01T12:58:27.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MessageWindowTypeEnum.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\MessageWindowTypeEnum.cs",
+              "RelativeDocumentMoniker": "MessageWindowTypeEnum.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\MessageWindowTypeEnum.cs",
+              "RelativeToolTip": "MessageWindowTypeEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:01:04.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FSObjectTypeEnum.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\FsItem\\FSObjectTypeEnum.cs",
+              "RelativeDocumentMoniker": "FsItem\\FSObjectTypeEnum.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\FsItem\\FSObjectTypeEnum.cs",
+              "RelativeToolTip": "FsItem\\FSObjectTypeEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T12:22:31.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DirServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\DirServiceResult.cs",
+              "RelativeDocumentMoniker": "Services\\DirServiceResult.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Services\\DirServiceResult.cs",
+              "RelativeToolTip": "Services\\DirServiceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:50:09.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TextBox.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextBox.cs",
+              "RelativeDocumentMoniker": "Components\\TextBox.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\TextBox.cs",
+              "RelativeToolTip": "Components\\TextBox.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAEwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T20:28:47.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:42:30.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TextEditorSearchWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorFuncs\\TextEditorSearchWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\TextEditorFuncs\\TextEditorSearchWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorFuncs\\TextEditorSearchWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\TextEditorFuncs\\TextEditorSearchWindow.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAEsAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T22:11:16.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MessageBox.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\MessageBox.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\MessageBox.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\MessageBox.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\MessageBox.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAADUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T10:03:56.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TextEditorReplaceWindow.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorFuncs\\TextEditorReplaceWindow.cs",
+              "RelativeDocumentMoniker": "Windows\\PopupWindows\\TextEditorFuncs\\TextEditorReplaceWindow.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\PopupWindows\\TextEditorFuncs\\TextEditorReplaceWindow.cs",
+              "RelativeToolTip": "Windows\\PopupWindows\\TextEditorFuncs\\TextEditorReplaceWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T22:56:45.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IComponent.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\IComponent.cs",
+              "RelativeDocumentMoniker": "Components\\IComponent.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\IComponent.cs",
+              "RelativeToolTip": "Components\\IComponent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:46:09.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Window.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\Window.cs",
+              "RelativeDocumentMoniker": "Windows\\Window.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Windows\\Window.cs",
+              "RelativeToolTip": "Windows\\Window.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAvwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:46:35.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Row.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Row.cs",
+              "RelativeDocumentMoniker": "Components\\Row.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\Row.cs",
+              "RelativeToolTip": "Components\\Row.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:48:32.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChoiceBox.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\ChoiceBox.cs",
+              "RelativeDocumentMoniker": "Components\\ChoiceBox.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\ChoiceBox.cs",
+              "RelativeToolTip": "Components\\ChoiceBox.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA6wCUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T23:02:51.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Application.cs",
+              "RelativeDocumentMoniker": "Application.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Application.cs",
+              "RelativeToolTip": "Application.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAArwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:47:01.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LabelBox.cs",
+              "DocumentMoniker": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\LabelBox.cs",
+              "RelativeDocumentMoniker": "Components\\LabelBox.cs",
+              "ToolTip": "C:\\Users\\sasas\\OneDrive\\Plocha\\osobn\u00ED disk (sd\u00EDlen\u00E1 data ss\u0161vt)\\3. ro\u010Dn\u00EDk\\Midnight Commander_v11_3\\Components\\LabelBox.cs",
+              "RelativeToolTip": "Components\\LabelBox.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwB0AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T16:36:23.604Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
